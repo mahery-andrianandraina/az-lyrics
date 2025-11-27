@@ -1,0 +1,42 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+*.log
+*.ini
+*.bak
+*.tmp
+*.swp
+
+# Windows hidden folders
+AppData/
+Application Data/
+Local Settings/
+Cookies/
+Recent/
+SendTo/
+Favorites/
+OneDrive/
+NTUSER.DAT
+ntuser.ini
+*.TM.blf
+*.TMContainer*
+*.LOG*
+
+# IDE / editor files
+.vscode/
+.eclipse/
+.idea/
+.nbproject/
+.nbi/
+.nbpofile/
+*.class
+/build/
+*.jar
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+
+# Others
+Saved Games/
